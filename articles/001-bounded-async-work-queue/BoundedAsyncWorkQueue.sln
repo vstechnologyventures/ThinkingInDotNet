@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoundedQueue", "src\BoundedQueue\BoundedQueue.csproj", "{A1E0C4E7-6A7D-4F6B-9E5E-0A4D3B7C1001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoundedQueue.Tests", "tests\BoundedQueue.Tests\BoundedQueue.Tests.csproj", "{B2F1D5F8-7B8E-4A7C-AF6F-1B5E4C8D2002}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {A1E0C4E7-6A7D-4F6B-9E5E-0A4D3B7C1001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {A1E0C4E7-6A7D-4F6B-9E5E-0A4D3B7C1001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {A1E0C4E7-6A7D-4F6B-9E5E-0A4D3B7C1001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {A1E0C4E7-6A7D-4F6B-9E5E-0A4D3B7C1001}.Release|Any CPU.Build.0 = Release|Any CPU
+        {B2F1D5F8-7B8E-4A7C-AF6F-1B5E4C8D2002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {B2F1D5F8-7B8E-4A7C-AF6F-1B5E4C8D2002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {B2F1D5F8-7B8E-4A7C-AF6F-1B5E4C8D2002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {B2F1D5F8-7B8E-4A7C-AF6F-1B5E4C8D2002}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+EndGlobal
